@@ -1,4 +1,4 @@
-# Hi, I'm Nathan ðŸ‘‹
+# Hi, I'm Nathan
 
 **Second Line Support Engineer** | Edinburgh, UK | Currently at Zonal
 
@@ -48,7 +48,7 @@ I'm building this portfolio to document my projects and share the work I've been
 
 ---
 
-## ðŸ“‚ Featured Projects
+## Featured Projects
 
 ### [Cloud Security Hub](https://github.com/nmshepherd/cloud-security-hub)
 Portfolio landing page bringing together my security-focused projects, documentation, and write-ups in one place.
