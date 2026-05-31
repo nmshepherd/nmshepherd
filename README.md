@@ -29,7 +29,7 @@ This repository serves as my central **Portfolio Hub**. I have split my projects
 
 ## 🚀 Projects Showcase
 
-### 🤖 AI-Assisted Builds (`portfolio-ai`)
+### 🤖 AI-Assisted Builds
 *These projects demonstrate my ability to architect complex systems and orchestrate AI tools to accelerate the development pipeline.*
 
 | Project Repository | Description | Core IAM Skills | Status |
@@ -37,8 +37,8 @@ This repository serves as my central **Portfolio Hub**. I have split my projects
 | **[JML Identity Lifecycle Automation](https://github.com/nmshepherd/jml-automation-script)** | Serverless Joiner · Mover · Leaver engine for Hybrid AD & Entra ID. Event-driven automation via Azure Service Bus with zero-trust offboarding and ABAC-driven transitions. | `PowerShell` `Graph API` `Terraform` `Service Bus` | ✅ Complete |
 | **[Conditional Access Framework as Code](https://github.com/nmshepherd/conditional-access)** | Production-grade Policy-as-Code framework with 36 Entra Conditional Access policies across 3 maturity tiers, deployed via Terraform with GitHub Actions CI/CD. | `Terraform` `Entra ID` `CI/CD` `Policy as Code` | ✅ Complete |
 
-### 🛠️ Manual Engineering (`portfolio-manual`)
-*These projects demonstrate my foundational coding skills, deep debugging capabilities, and core infrastructure knowledge.*
+### 🛠️ Manual Engineering
+*These projects demonstrate my foundational coding skills, core infrastructure knowledge, and achitectural design skills.*
 
 | Project Repository | Description | Core IAM Skills | Status |
 | :--- | :--- | :--- | :--- |
