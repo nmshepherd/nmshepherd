@@ -34,14 +34,15 @@ This repository serves as my central **Portfolio Hub**. I have split my projects
 
 | Project Repository | Description | Core IAM Skills | Status |
 | :--- | :--- | :--- | :--- |
-| **[Project Name Will Go Here]** | A brief description of what the tool does. | `Graph API` `OAuth2` | 🚧 Planned |
+| **[JML Identity Lifecycle Automation](https://github.com/nmshepherd/jml-automation-script)** | Serverless Joiner · Mover · Leaver engine for Hybrid AD & Entra ID. Event-driven automation via Azure Service Bus with zero-trust offboarding and ABAC-driven transitions. | `PowerShell` `Graph API` `Terraform` `Service Bus` | ✅ Complete |
+| **[Conditional Access Framework as Code](https://github.com/nmshepherd/conditional-access)** | Production-grade Policy-as-Code framework with 36 Entra Conditional Access policies across 3 maturity tiers, deployed via Terraform with GitHub Actions CI/CD. | `Terraform` `Entra ID` `CI/CD` `Policy as Code` | ✅ Complete |
 
 ### 🛠️ Manual Engineering (`portfolio-manual`)
 *These projects demonstrate my foundational coding skills, deep debugging capabilities, and core infrastructure knowledge.*
 
 | Project Repository | Description | Core IAM Skills | Status |
 | :--- | :--- | :--- | :--- |
-| **[Project Name Will Go Here]** | A brief description of what the tool does. | `Entra ID` `RBAC` | 🚧 Planned |
+| **[Emergency Access Accounts](https://github.com/nmshepherd/emergency-access-accounts)** | Complete reference architecture for Microsoft Entra Emergency Access accounts with threat modelling, Restricted Management Administrative Units, and compliance alignment (NIST, ISO 27001, CIS). | `Entra ID` `RBAC` `RMAU` `Security` | ✅ Complete |
 
 ---
 
