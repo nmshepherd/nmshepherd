@@ -1,19 +1,11 @@
-# Hi, I'm Nathan
+# ☁️ Nathan Shepherd | Identity & Access | Cloud & Hybrid Solutions
+<div align="center">
+  Edinburgh, UK
+</div>
 
-**Second Line Support Engineer** | Edinburgh, UK | Currently at Zonal
 
-I work in the Microsoft identity space, covering Entra ID, hybrid Active Directory, Intune, and Defender. My day-to-day is focused on how people authenticate, what they can access, and making sure neither of those things are a security risk.
-
-I've led projects around phishing-resistant authentication using YubiKeys, built out emergency access accounts with proper monitoring, and rolled out BeyondTrust EPM to strip standing admin rights across the organisation. I also redesigned Mac deployment using Platform SSO and Secure Enclave to deliver a passwordless experience that actually works in an enterprise setting.
-
-Outside of the identity side, I implement SSO across third-party applications, handle endpoint security monitoring through Defender and Arctic Wolf, and act as the subject matter expert for Entra ID and Intune within my team. I'm also the IT AI Champion at Zonal, driving AI adoption and policy across the company.
-
-I'm building this portfolio to document my projects and share the work I've been doing. Long term, I'm looking to move deeper into access governance and building scalable identity solutions.
-
----
-
-## Tech & Tools
-
+<div align="center">
+ 
 ![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Active Directory](https://img.shields.io/badge/Active_Directory-003366?style=for-the-badge&logo=windows&logoColor=white)
 ![Intune](https://img.shields.io/badge/Microsoft_Intune-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
@@ -24,6 +16,32 @@ I'm building this portfolio to document my projects and share the work I've been
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Windows Autopilot](https://img.shields.io/badge/Windows_Autopilot-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![Exchange Online](https://img.shields.io/badge/Exchange_Online-0078D4?style=for-the-badge&logo=microsoftexchange&logoColor=white)
+</div>
+
+## 👋 About Me
+I am a IT Engineer specialising in **Identity and Access Management (IAM)** within Microsoft Entra & Azure.
+
+I have designed and implemented high-impact enterpise security solutions, including phishing-resistant YubiKey authentication, Emergency Access accounts and an Endpoint Priviledge Management solution. My core focus is building secure, scalable identity architectures and driving modern access governance.
+
+This repository serves as my central **Portfolio Hub**. I have split my projects into two sections, those built using AI and those built by hand. As AI becomes a leading skill, engineers who can leverage this skill effectively are becoming more valuable. Below you will find links to my dedicated project repositories:
+
+---
+
+## 🚀 Projects Showcase
+
+### 🤖 AI-Assisted Builds (`portfolio-ai`)
+*These projects demonstrate my ability to architect complex systems and orchestrate AI tools to accelerate the development pipeline.*
+
+| Project Repository | Description | Core IAM Skills | Status |
+| :--- | :--- | :--- | :--- |
+| **[Project Name Will Go Here]** | A brief description of what the tool does. | `Graph API` `OAuth2` | 🚧 Planned |
+
+### 🛠️ Manual Engineering (`portfolio-manual`)
+*These projects demonstrate my foundational coding skills, deep debugging capabilities, and core infrastructure knowledge.*
+
+| Project Repository | Description | Core IAM Skills | Status |
+| :--- | :--- | :--- | :--- |
+| **[Project Name Will Go Here]** | A brief description of what the tool does. | `Entra ID` `RBAC` | 🚧 Planned |
 
 ---
 
@@ -33,28 +51,6 @@ I'm building this portfolio to document my projects and share the work I've been
 |---|---|
 | **SC-300** | Microsoft Identity and Access Administrator |
 | **AZ-900** | Microsoft Azure Fundamentals |
-
----
-
-## Key Projects & Achievements
-
-- Designed and implemented **phishing-resistant authentication** using YubiKeys, enforced through Conditional Access and Privileged Identity Management
-- Built **emergency access (break-glass) accounts** with phishing-resistant auth, locked down with Restricted Management Administrative Units and monitored through Defender and Log Analytics
-- Led the rollout of **BeyondTrust EPM** across the organisation, removing standing admin rights and enforcing least privilege
-- Redesigned **Mac deployment** using Platform SSO and Secure Enclave for a passwordless enterprise experience
-- Delivered a centralised **third-party software update solution** across all endpoints, improving compliance
-- Implemented **SSO** across third-party applications to streamline provisioning and reduce manual overhead
-- Driving **AI adoption and policy** across the company as IT AI Champion
-
----
-
-## Featured Projects
-
-### [Cloud Security Hub](https://github.com/nmshepherd/cloud-security-hub)
-Portfolio landing page bringing together my security-focused projects, documentation, and write-ups in one place.
-
-### [JML Automation Script](https://github.com/nmshepherd/jml-automation-script)
-A drop-in engine to automate Joiners, Movers, and Leavers processes from HR systems into Active Directory. Built for hybrid enterprises that are fed up with doing user lifecycle management manually.
 
 ---
 
@@ -68,7 +64,6 @@ A drop-in engine to automate Joiners, Movers, and Leavers processes from HR syst
 
 ---
 
-## Get In Touch
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://uk.linkedin.com/in/nathan-marcus-shepherd)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nmshepherd1@gmail.com)
+## 🔗 Connect with Me
+- [👔 LinkedIn Profile](https://uk.linkedin.com/in/nathan-marcus-shepherd)
+- [📄 Read my CV](#)
