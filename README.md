@@ -67,4 +67,4 @@ This repository serves as my central **Portfolio Hub**. I have split my projects
 
 ## 🔗 Connect with Me
 - [👔 LinkedIn Profile](https://uk.linkedin.com/in/nathan-marcus-shepherd)
-- [📄 Read my CV](./Nathan_Shepherd_CV.docx)
+- [📄 Read my CV](./Nathan_Shepherd_CV.pdf)
