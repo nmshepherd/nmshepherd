@@ -34,8 +34,8 @@ This repository serves as my central **Portfolio Hub**. I have split my projects
 
 | Project Repository | Description | Core IAM Skills | Status |
 | :--- | :--- | :--- | :--- |
-| **[JML Identity Lifecycle Automation](https://github.com/nmshepherd/jml-automation-script)** | Serverless Joiner · Mover · Leaver engine for Hybrid AD & Entra ID. Event-driven automation via Azure Service Bus with zero-trust offboarding and ABAC-driven transitions. | `PowerShell` `Graph API` `Terraform` `Service Bus` | ✅ Complete |
-| **[Conditional Access Framework as Code](https://github.com/nmshepherd/conditional-access)** | Production-grade Policy-as-Code framework with 36 Entra Conditional Access policies across 3 maturity tiers, deployed via Terraform with GitHub Actions CI/CD. | `Terraform` `Entra ID` `CI/CD` `Policy as Code` | ✅ Complete |
+| **[JML Identity Lifecycle Automation](https://github.com/nmshepherd/jml-automation-script)** | An HR-agnostic identity lifecycle engine you could drop into any hybrid enterprise. Plumb in your HR source, and it automatically provisions joiners, realigns access for movers, and instantly locks out leavers. Eliminate manual offboarding delays, reclaiming licenses, and closing the privilege drift gap. | `PowerShell` `Graph API` `Terraform` `Service Bus` | ✅ Complete |
+| **[Conditional Access Framework as Code](https://github.com/nmshepherd/conditional-access)** | A complete, fork-and-deploy Conditional Access framework as code. Clone the repo, plug in your tenant details, and deploy 36 peer-reviewed security policies across three maturity tiers. Shift CA management from portal clicking to a governed GitOps workflow with automated drift detection. | `Terraform` `Entra ID` `CI/CD` `Policy as Code` | ✅ Complete |
 
 ### Manual Engineering
 *These projects demonstrate my foundational coding skills, core infrastructure knowledge, and achitectural design skills.*
