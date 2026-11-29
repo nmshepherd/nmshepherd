@@ -1,8 +1,6 @@
-# Nathan Shepherd | Identity & Access | Cloud & Hybrid Solutions
+# Nathan Shepherd
 
-<div align="center">
-  Edinburgh, UK
-</div>
+**Identity & access and endpoint security** · Entra ID · Conditional Access · Intune · SC-300 · Edinburgh, UK
 
 <div align="center">
 
