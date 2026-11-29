@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.png" width="100%" alt="Nathan Shepherd, identity and access and endpoint security. Stronger sign-ins. Fewer admin rights. Passkeys, Conditional Access, PIM.">
+<img src="assets/header-card.png" width="100%" alt="Nathan Shepherd, identity and access and endpoint security. Stronger sign-ins. Fewer admin rights. Passkeys, Conditional Access, PIM.">
 
-**[LinkedIn](https://uk.linkedin.com/in/nathan-marcus-shepherd)** &nbsp;&nbsp;·&nbsp;&nbsp; **[CV (PDF)](./Nathan_Shepherd_CV.pdf)**
+<a href="https://uk.linkedin.com/in/nathan-marcus-shepherd"><img src="assets/header-linkedin.png" width="150" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="./Nathan_Shepherd_CV.pdf"><img src="assets/header-cv.png" width="150" alt="CV (PDF)"></a>
 
 </div>
 
