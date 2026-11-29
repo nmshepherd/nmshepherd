@@ -4,9 +4,9 @@
 
 ### Identity, access and endpoint security
 
-<img src="assets/header-card.png" width="100%" alt="Stronger sign-ins. Fewer admin rights. Passkeys, Conditional Access, PIM.">
+<img src="assets/header-card.png?v=2" width="100%" alt="Stronger sign-ins. Fewer admin rights. Passkeys, Conditional Access, PIM.">
 
-<a href="https://uk.linkedin.com/in/nathan-marcus-shepherd"><img src="assets/header-linkedin.png" width="150" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="./Nathan_Shepherd_CV.pdf"><img src="assets/header-cv.png" width="150" alt="CV"></a>
+<a href="https://uk.linkedin.com/in/nathan-marcus-shepherd"><img src="assets/header-linkedin.png?v=2" width="150" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="./Nathan_Shepherd_CV.pdf"><img src="assets/header-cv.png?v=2" width="150" alt="CV"></a>
 
 </div>
 
