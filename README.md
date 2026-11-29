@@ -1,17 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Nathan Shepherd: identity and access and endpoint security. Authentication methods policy with text message, voice call and software OATH tokens disabled, and Microsoft Authenticator and passkeys enabled.">
+<img src="assets/banner.png" width="100%" alt="Nathan Shepherd, identity and access and endpoint security. Stronger sign-ins. Fewer admin rights. Passkeys, Conditional Access, PIM.">
 
-<a href="https://uk.linkedin.com/in/nathan-marcus-shepherd"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="./Nathan_Shepherd_CV.pdf"><img src="https://img.shields.io/badge/Read_my_CV-182338?style=for-the-badge&logo=adobeacrobatreader&logoColor=6FD8AE" alt="Read my CV"></a>
-
-<img src="https://img.shields.io/badge/Entra_ID-182338?style=flat-square&logo=microsoftazure&logoColor=9FB1CC" alt="Entra ID">
-<img src="https://img.shields.io/badge/Conditional_Access-182338?style=flat-square" alt="Conditional Access">
-<img src="https://img.shields.io/badge/Intune-182338?style=flat-square&logo=microsoft&logoColor=9FB1CC" alt="Intune">
-<img src="https://img.shields.io/badge/PIM-182338?style=flat-square" alt="PIM">
-<img src="https://img.shields.io/badge/PowerShell-182338?style=flat-square&logo=powershell&logoColor=9FB1CC" alt="PowerShell">
-<img src="https://img.shields.io/badge/Microsoft_Graph-182338?style=flat-square" alt="Microsoft Graph">
-<img src="https://img.shields.io/badge/SC--300-certified-173A33?style=flat-square&labelColor=182338" alt="SC-300 certified">
+**[LinkedIn](https://uk.linkedin.com/in/nathan-marcus-shepherd)** &nbsp;&nbsp;·&nbsp;&nbsp; **[CV (PDF)](./Nathan_Shepherd_CV.pdf)**
 
 </div>
 
