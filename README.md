@@ -1,21 +1,6 @@
-# Nathan Shepherd
+# Identity & access and endpoint security
 
-**Identity & access and endpoint security** · Entra ID · Conditional Access · Intune · SC-300 · Edinburgh, UK
-
-<div align="center">
-
-![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Active Directory](https://img.shields.io/badge/Active_Directory-003366?style=for-the-badge&logo=windows&logoColor=white)
-![Intune](https://img.shields.io/badge/Microsoft_Intune-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![Microsoft Defender](https://img.shields.io/badge/Microsoft_Defender-00A4EF?style=for-the-badge&logo=microsoft&logoColor=white)
-![Microsoft 365](https://img.shields.io/badge/Microsoft_365-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![BeyondTrust](https://img.shields.io/badge/BeyondTrust_EPM-2B579A?style=for-the-badge&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Windows Autopilot](https://img.shields.io/badge/Windows_Autopilot-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Exchange Online](https://img.shields.io/badge/Exchange_Online-0078D4?style=for-the-badge&logo=microsoftexchange&logoColor=white)
-
-</div>
+Entra ID · Conditional Access · Intune · PIM · PowerShell and Microsoft Graph · SC-300
 
 ## About
 
