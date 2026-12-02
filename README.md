@@ -1,46 +1,33 @@
-<div align="center">
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-card-dark.png?v=3">
+  <img src="assets/header-card.png?v=3" width="100%" alt="Stronger sign-ins. Fewer admin rights.">
+</picture>
+</p>
 
-# Nathan Shepherd
+Workforce identity and endpoint security in Microsoft environments (Active Directory, Entra ID, Intune). I tighten access controls without locking people out.
 
-### Identity, access and endpoint security
+## What I've delivered
 
-<img src="assets/header-card.png?v=2" width="100%" alt="Stronger sign-ins. Fewer admin rights. Passkeys, Conditional Access, PIM.">
+- Moved 500 staff from per-user MFA to the authentication methods policy. The 21% still on SMS, voice or software tokens moved to Authenticator or passkeys, and the legacy methods were disabled.
+- Put YubiKey FIDO2 keys on every admin account, enforced phishing-resistant MFA through Conditional Access and moved admin roles to just-in-time access through PIM.
+- Rolled out BeyondTrust EPM and Windows LAPS to all end-user devices, which removed standing local admin rights.
+- Protected break-glass accounts with a Restricted Management Administrative Unit and KQL alerting in Log Analytics.
 
-<a href="https://uk.linkedin.com/in/nathan-marcus-shepherd"><img src="assets/header-linkedin.png?v=2" width="150" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="./Nathan_Shepherd_CV.pdf"><img src="assets/header-cv.png?v=2" width="150" alt="CV"></a>
+## Case studies
 
-</div>
+Write-ups of identity projects I delivered at work: what I did and what I'd do differently.
 
-
-## About
-
-I am an IT Engineer specialising in identity, access, endpoint, and cloud security across Microsoft Entra ID, Azure, Microsoft 365, Intune, and hybrid Active Directory environments.
-
-My work focuses on Conditional Access, phishing-resistant authentication, emergency access design, privileged access, identity lifecycle automation, and practical governance for modern Microsoft estates.
-
-## Selected Projects
-
-| Project | What it demonstrates | Evidence |
-| :--- | :--- | :--- |
-| **[JML Identity Lifecycle Automation](https://github.com/nmshepherd/jml-automation-script)** | Joiner, mover, and leaver automation patterns for hybrid AD and Entra ID using PowerShell, Microsoft Graph, Service Bus, and Terraform. | Scripts, shared functions, Terraform infrastructure, lifecycle flow documentation |
-| **[Conditional Access Framework as Code](https://github.com/nmshepherd/conditional-access)** | Terraform-based Conditional Access framework with reusable modules, tiered policy rollout, report-only design, and CI validation patterns. | Terraform modules, policy matrix, deployment guide, GitHub Actions validation |
-| **[Emergency Access Accounts](https://github.com/nmshepherd/emergency-access-accounts)** | Microsoft Entra break-glass account reference architecture covering threat modelling, Restricted Management Administrative Units, monitoring, testing, and governance. | Security design, operational checklist, compliance mapping |
+- **[Phishing-resistant MFA rollout](https://github.com/nmshepherd/phishing-resistant-mfa-rollout)**: retiring SMS, voice and software OATH MFA in Microsoft Entra ID ahead of Microsoft's February 2027 deadline.
+- **[Emergency access accounts](https://github.com/nmshepherd/emergency-access-accounts)**: break-glass account design for Microsoft Entra ID, covering protection, monitoring, testing and governance.
 
 ## Certifications
 
-| Certification | Details |
-| :--- | :--- |
-| **SC-300** | Microsoft Identity and Access Administrator |
-| **AZ-900** | Microsoft Azure Fundamentals |
+- **SC-300:** Microsoft Identity and Access Administrator
+- **AZ-900:** Microsoft Azure Fundamentals
 
-## Skills
+## Get in touch
 
-- **Identity & Access:** Conditional Access, MFA, SSO, Identity Lifecycle Management, Privileged Access Management
-- **Endpoint Management:** Intune, Windows Autopilot, macOS Platform SSO
-- **Security:** Microsoft Defender, Arctic Wolf, Endpoint Privilege Management
-- **Automation:** PowerShell scripting, process automation
-- **General:** Technical documentation, stakeholder communication, mentoring, SOP authoring
+Open to identity and access or endpoint security roles in Edinburgh or remote.
 
-## Connect
-
-- [LinkedIn Profile](https://uk.linkedin.com/in/nathan-marcus-shepherd)
-- [Read my CV](./Nathan_Shepherd_CV.pdf)
+<a href="https://uk.linkedin.com/in/nathan-marcus-shepherd"><img src="assets/header-linkedin.png?v=3" width="150" alt="LinkedIn profile"></a>&nbsp;&nbsp;<a href="./Nathan_Shepherd_CV.pdf"><img src="assets/header-cv.png?v=3" width="150" alt="CV (PDF)"></a>
