@@ -1,9 +1,16 @@
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-card-dark.png?v=3">
-  <img src="assets/header-card.png?v=3" width="100%" alt="Stronger sign-ins. Fewer admin rights.">
-</picture>
-</p>
+<div align="center">
+
+# Nathan Shepherd
+
+### Identity, access and endpoint security
+
+<img src="assets/header-card.png?v=4" width="100%" alt="Stronger sign-ins. Fewer admin rights. Passkeys, Conditional Access, PIM.">
+
+<a href="https://uk.linkedin.com/in/nathan-marcus-shepherd"><img src="assets/header-linkedin.png?v=4" width="150" alt="LinkedIn profile"></a>&nbsp;&nbsp;<a href="./Nathan_Shepherd_CV.pdf"><img src="assets/header-cv.png?v=4" width="150" alt="CV (PDF)"></a>
+
+</div>
+
+## About
 
 Workforce identity and endpoint security in Microsoft environments (Active Directory, Entra ID, Intune). I tighten access controls without locking people out.
 
@@ -18,8 +25,8 @@ Workforce identity and endpoint security in Microsoft environments (Active Direc
 
 Write-ups of identity projects I delivered at work: what I did and what I'd do differently.
 
-- **[Phishing-resistant MFA rollout](https://github.com/nmshepherd/phishing-resistant-mfa-rollout)**: retiring SMS, voice and software OATH MFA in Microsoft Entra ID ahead of Microsoft's February 2027 deadline.
-- **[Emergency access accounts](https://github.com/nmshepherd/emergency-access-accounts)**: break-glass account design for Microsoft Entra ID, covering protection, monitoring, testing and governance.
+- **[Phishing-resistant MFA rollout](https://github.com/nmshepherd/phishing-resistant-mfa-case-study)**: retiring SMS, voice and software OATH MFA in Microsoft Entra ID ahead of Microsoft's February 2027 deadline.
+- **[Emergency access accounts](https://github.com/nmshepherd/emergency-access-accounts-case-study)**: break-glass account design for Microsoft Entra ID, covering protection, monitoring, testing and governance.
 
 ## Certifications
 
@@ -28,6 +35,4 @@ Write-ups of identity projects I delivered at work: what I did and what I'd do d
 
 ## Get in touch
 
-Open to identity and access or endpoint security roles in Edinburgh or remote.
-
-<a href="https://uk.linkedin.com/in/nathan-marcus-shepherd"><img src="assets/header-linkedin.png?v=3" width="150" alt="LinkedIn profile"></a>&nbsp;&nbsp;<a href="./Nathan_Shepherd_CV.pdf"><img src="assets/header-cv.png?v=3" width="150" alt="CV (PDF)"></a>
+Open to identity and access or endpoint security roles in Edinburgh or remote. The quickest way to reach me is [LinkedIn](https://uk.linkedin.com/in/nathan-marcus-shepherd).
