@@ -49,7 +49,7 @@ Tightening security is easy in theory, but doing it without locking people out i
 ## Write-ups
 
 - **[Phishing-resistant MFA rollout](https://github.com/nmshepherd/phishing-resistant-mfa-case-study)** (case study): moving 500 staff off weak MFA ahead of Microsoft's 1 February 2027 cut-off, with no one left without a working method.
-- **[Emergency access accounts](https://github.com/nmshepherd/emergency-access-accounts-case-study)** (design guide): how I'd set up break-glass accounts in Entra ID, covering authentication, Conditional Access exclusions, RMAU protection, alerting and testing.
+- **[Emergency access accounts](https://github.com/nmshepherd/entra-emergency-access-guide)** (design guide): how I'd set up break-glass accounts in Entra ID, covering authentication, Conditional Access exclusions, RMAU protection, alerting and testing.
 
 ## Toolkit
 
