@@ -2,11 +2,25 @@
 
 # Nathan Shepherd
 
-### Identity, access and endpoint security
+Identity, access and endpoint security
 
-<img src="assets/header-card.png?v=4" width="100%" alt="Stronger sign-ins. Fewer admin rights. Passkeys, Conditional Access, PIM.">
+### Stronger sign-ins. Fewer admin rights.
 
-<a href="https://uk.linkedin.com/in/nathan-marcus-shepherd"><img src="assets/header-linkedin.png?v=4" width="140" alt="LinkedIn profile"></a>&nbsp;&nbsp;<a href="./Nathan_Shepherd_CV.pdf"><img src="assets/header-cv.png?v=4" width="140" alt="CV (PDF)"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Passkeys-e6edf3?style=flat-square">
+  <img alt="Passkeys" src="https://img.shields.io/badge/Passkeys-24292f?style=flat-square">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Conditional_Access-e6edf3?style=flat-square">
+  <img alt="Conditional Access" src="https://img.shields.io/badge/Conditional_Access-24292f?style=flat-square">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PIM-e6edf3?style=flat-square">
+  <img alt="PIM" src="https://img.shields.io/badge/PIM-24292f?style=flat-square">
+</picture>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nathan-marcus-shepherd)
+[![CV](https://img.shields.io/badge/CV-1f883d?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI+PHBhdGggZD0iTTQgMS41aDUuNUwxMyA1djkuNUg0eiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNOS41IDEuNVY1SDEzTTYgOC41aDVNNiAxMWg1IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjEuNSIvPjwvc3ZnPg==)](./Nathan_Shepherd_CV.pdf)
 
 </div>
 
